@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+
+<section class="services-section">
+
+    <h1 class="services-title">Our Services</h1>
+
+    <div class="card-container">
+
+        <!-- CARD 1 -->
+         <div class="card">
+
+            <!-- <img src="{ % static 'images/transport.jpg' % }" alt="transport"> -->
+            <img src="{% static 'images/transport.png'% }" alt="transport">
+
+            <h3>Transport booking</h3>
+
+            <p>
+                Book trusted transporters quickly and safely
+            </p>
+
+         </div>
+
+         <!-- CARD 2 -->
+          <div class="card">
+
+            <img src="{ % static 'images/tracking.webp' % }" alt="tracking">
+
+            <h3>Real-Time Tracking</h3>
+
+            <p>
+                Track produce deliveries live from pickup to destination.
+            </p>
+          </div>
+
+         <div class="card">
+
+            
+            <img src="{ % static 'images/verified.jpg' % }" alt="verified">
+
+            <h3>Verified Transporters</h3>
+
+            <p>
+                Work with trusted and verified logistics partners
+            </p>
+
+         </div> 
+    </div>
+
+
+</section>
+
+{% endblock %}
